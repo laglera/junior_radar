@@ -64,7 +64,7 @@ con.sql("""
     SELECT * EXCLUDE (rn) FROM (
         SELECT *,
                row_number() OVER (PARTITION BY company, title, location
-                                  ORDER BY first_seen) AS rn
+                                  ORDER BY first_seen, url) AS rn
         FROM jobs
         WHERE source = 'shard'
     )

@@ -62,7 +62,7 @@ DuckDB · Polars · pandas · Plotly · scikit-learn · LightGBM · SHAP · Stre
 ## Roadmap
 
 - [x] **Fase 0:** estructura del proyecto, entorno y script de descarga
-- [ ] **Fase 1:** ingesta CSV → Parquet con DuckDB y perfilado de los datos
+- [x] **Fase 1:** ingesta CSV → Parquet con DuckDB y perfilado de los datos
 - [ ] **Fase 2:** análisis exploratorio con conclusiones
 - [ ] **Fase 3:** modelo de salario (Pipeline + LightGBM + SHAP)
 - [ ] **Fase 4:** skill gap
